@@ -1,36 +1,10 @@
 {
-  "generated_at": "2026-12-03T08:27:11.975751+00:00",
+  "generated_at": "2026-12-04T15:31:51.380562+00:00",
   "dry_run": false,
   "total_fixtures": 20,
   "total_tier1_bets": 0,
   "total_tier2_bets": 0,
   "fixtures": [
-    {
-      "fixture_id": 560662,
-      "home_team": "Tottenham Hotspur FC",
-      "away_team": "Fulham FC",
-      "kickoff_utc": "2026-12-03T20:00:00Z",
-      "league": "Premier League",
-      "league_country": "England",
-      "model_lambdas": {
-        "home_expected_goals": 1.35,
-        "away_expected_goals": 0.8,
-        "total_expected_goals": 2.15,
-        "expected_cards": 3.6
-      },
-      "model_projections": {
-        "btts_yes": 0.4079,
-        "over_2_5_goals": 0.3639,
-        "over_1_5_goals": 0.6331,
-        "home_win": 0.4975,
-        "draw": 0.2806,
-        "away_win": 0.2219
-      },
-      "using_xg": false,
-      "bets": [],
-      "builder": null,
-      "odds_available": false
-    },
     {
       "fixture_id": 560676,
       "home_team": "Chelsea FC",
@@ -91,18 +65,18 @@
       "league": "Premier League",
       "league_country": "England",
       "model_lambdas": {
-        "home_expected_goals": 1.458,
+        "home_expected_goals": 1.728,
         "away_expected_goals": 1.1,
-        "total_expected_goals": 2.558,
+        "total_expected_goals": 2.828,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.5119,
-        "over_2_5_goals": 0.471,
-        "over_1_5_goals": 0.7244,
-        "home_win": 0.4533,
-        "draw": 0.2613,
-        "away_win": 0.2853
+        "btts_yes": 0.5486,
+        "over_2_5_goals": 0.5372,
+        "over_1_5_goals": 0.7736,
+        "home_win": 0.5207,
+        "draw": 0.2377,
+        "away_win": 0.2416
       },
       "using_xg": false,
       "bets": [],
@@ -117,18 +91,18 @@
       "league": "Premier League",
       "league_country": "England",
       "model_lambdas": {
-        "home_expected_goals": 1.62,
-        "away_expected_goals": 1.2,
-        "total_expected_goals": 2.82,
+        "home_expected_goals": 1.566,
+        "away_expected_goals": 1.15,
+        "total_expected_goals": 2.716,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.5605,
-        "over_2_5_goals": 0.5353,
-        "over_1_5_goals": 0.7723,
-        "home_win": 0.4715,
-        "draw": 0.2456,
-        "away_win": 0.283
+        "btts_yes": 0.5406,
+        "over_2_5_goals": 0.5103,
+        "over_1_5_goals": 0.7542,
+        "home_win": 0.4695,
+        "draw": 0.2509,
+        "away_win": 0.2796
       },
       "using_xg": false,
       "bets": [],
@@ -247,18 +221,18 @@
       "league": "Premier League",
       "league_country": "England",
       "model_lambdas": {
-        "home_expected_goals": 1.08,
-        "away_expected_goals": 1.2,
-        "total_expected_goals": 2.28,
+        "home_expected_goals": 0.972,
+        "away_expected_goals": 1.15,
+        "total_expected_goals": 2.122,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.4615,
-        "over_2_5_goals": 0.3987,
-        "over_1_5_goals": 0.6645,
-        "home_win": 0.328,
-        "draw": 0.2845,
-        "away_win": 0.3875
+        "btts_yes": 0.4248,
+        "over_2_5_goals": 0.3563,
+        "over_1_5_goals": 0.626,
+        "home_win": 0.3065,
+        "draw": 0.2961,
+        "away_win": 0.3974
       },
       "using_xg": false,
       "bets": [],
@@ -273,18 +247,18 @@
       "league": "Premier League",
       "league_country": "England",
       "model_lambdas": {
-        "home_expected_goals": 1.242,
-        "away_expected_goals": 1.05,
-        "total_expected_goals": 2.292,
+        "home_expected_goals": 1.296,
+        "away_expected_goals": 1.1,
+        "total_expected_goals": 2.396,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.4623,
-        "over_2_5_goals": 0.4018,
-        "over_1_5_goals": 0.6673,
-        "home_win": 0.4061,
-        "draw": 0.2826,
-        "away_win": 0.3113
+        "btts_yes": 0.4846,
+        "over_2_5_goals": 0.4292,
+        "over_1_5_goals": 0.6907,
+        "home_win": 0.4099,
+        "draw": 0.2752,
+        "away_win": 0.3149
       },
       "using_xg": false,
       "bets": [],
@@ -519,6 +493,32 @@
         "home_win": 0.4419,
         "draw": 0.2597,
         "away_win": 0.2984
+      },
+      "using_xg": false,
+      "bets": [],
+      "builder": null,
+      "odds_available": false
+    },
+    {
+      "fixture_id": 564769,
+      "home_team": "Sevilla FC",
+      "away_team": "M\u00e1laga CF",
+      "kickoff_utc": "2026-12-07T20:00:00Z",
+      "league": "La Liga",
+      "league_country": "Spain",
+      "model_lambdas": {
+        "home_expected_goals": 1.944,
+        "away_expected_goals": 1.35,
+        "total_expected_goals": 3.294,
+        "expected_cards": 3.6
+      },
+      "model_projections": {
+        "btts_yes": 0.6347,
+        "over_2_5_goals": 0.6394,
+        "over_1_5_goals": 0.8407,
+        "home_win": 0.5134,
+        "draw": 0.2204,
+        "away_win": 0.2662
       },
       "using_xg": false,
       "bets": [],
