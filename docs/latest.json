@@ -1,41 +1,15 @@
 {
-  "generated_at": "2026-12-04T15:31:51.380562+00:00",
+  "generated_at": "2026-12-05T16:02:16.362015+00:00",
   "dry_run": false,
   "total_fixtures": 20,
   "total_tier1_bets": 0,
   "total_tier2_bets": 0,
   "fixtures": [
     {
-      "fixture_id": 560676,
-      "home_team": "Chelsea FC",
-      "away_team": "Liverpool FC",
-      "kickoff_utc": "2026-12-05T12:30:00Z",
-      "league": "Premier League",
-      "league_country": "England",
-      "model_lambdas": {
-        "home_expected_goals": 1.458,
-        "away_expected_goals": 2.0,
-        "total_expected_goals": 3.458,
-        "expected_cards": 3.6
-      },
-      "model_projections": {
-        "btts_yes": 0.6635,
-        "over_2_5_goals": 0.6713,
-        "over_1_5_goals": 0.8596,
-        "home_win": 0.2812,
-        "draw": 0.2164,
-        "away_win": 0.5024
-      },
-      "using_xg": false,
-      "bets": [],
-      "builder": null,
-      "odds_available": false
-    },
-    {
       "fixture_id": 560673,
       "home_team": "Manchester United FC",
       "away_team": "Coventry City FC",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
+      "kickoff_utc": "2026-12-05T16:35:00Z",
       "league": "Premier League",
       "league_country": "England",
       "model_lambdas": {
@@ -51,84 +25,6 @@
         "home_win": 0.3035,
         "draw": 0.2068,
         "away_win": 0.4896
-      },
-      "using_xg": false,
-      "bets": [],
-      "builder": null,
-      "odds_available": false
-    },
-    {
-      "fixture_id": 560674,
-      "home_team": "Leeds United FC",
-      "away_team": "Ipswich Town FC",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "league": "Premier League",
-      "league_country": "England",
-      "model_lambdas": {
-        "home_expected_goals": 1.728,
-        "away_expected_goals": 1.1,
-        "total_expected_goals": 2.828,
-        "expected_cards": 3.6
-      },
-      "model_projections": {
-        "btts_yes": 0.5486,
-        "over_2_5_goals": 0.5372,
-        "over_1_5_goals": 0.7736,
-        "home_win": 0.5207,
-        "draw": 0.2377,
-        "away_win": 0.2416
-      },
-      "using_xg": false,
-      "bets": [],
-      "builder": null,
-      "odds_available": false
-    },
-    {
-      "fixture_id": 560678,
-      "home_team": "AFC Bournemouth",
-      "away_team": "Hull City AFC",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "league": "Premier League",
-      "league_country": "England",
-      "model_lambdas": {
-        "home_expected_goals": 1.566,
-        "away_expected_goals": 1.15,
-        "total_expected_goals": 2.716,
-        "expected_cards": 3.6
-      },
-      "model_projections": {
-        "btts_yes": 0.5406,
-        "over_2_5_goals": 0.5103,
-        "over_1_5_goals": 0.7542,
-        "home_win": 0.4695,
-        "draw": 0.2509,
-        "away_win": 0.2796
-      },
-      "using_xg": false,
-      "bets": [],
-      "builder": null,
-      "odds_available": false
-    },
-    {
-      "fixture_id": 560679,
-      "home_team": "Aston Villa FC",
-      "away_team": "Crystal Palace FC",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "league": "Premier League",
-      "league_country": "England",
-      "model_lambdas": {
-        "home_expected_goals": 2.106,
-        "away_expected_goals": 1.25,
-        "total_expected_goals": 3.356,
-        "expected_cards": 3.6
-      },
-      "model_projections": {
-        "btts_yes": 0.6266,
-        "over_2_5_goals": 0.6517,
-        "over_1_5_goals": 0.8481,
-        "home_win": 0.5703,
-        "draw": 0.208,
-        "away_win": 0.2217
       },
       "using_xg": false,
       "bets": [],
@@ -195,18 +91,18 @@
       "league": "Premier League",
       "league_country": "England",
       "model_lambdas": {
-        "home_expected_goals": 1.62,
-        "away_expected_goals": 1.05,
-        "total_expected_goals": 2.67,
+        "home_expected_goals": 1.35,
+        "away_expected_goals": 1.4,
+        "total_expected_goals": 2.75,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.5214,
-        "over_2_5_goals": 0.499,
-        "over_1_5_goals": 0.7458,
-        "home_win": 0.5064,
-        "draw": 0.2477,
-        "away_win": 0.2459
+        "btts_yes": 0.5581,
+        "over_2_5_goals": 0.5185,
+        "over_1_5_goals": 0.7603,
+        "home_win": 0.3609,
+        "draw": 0.2554,
+        "away_win": 0.3837
       },
       "using_xg": false,
       "bets": [],
@@ -266,25 +162,77 @@
       "odds_available": false
     },
     {
-      "fixture_id": 564770,
-      "home_team": "Deportivo Alav\u00e9s",
-      "away_team": "RCD Espanyol de Barcelona",
-      "kickoff_utc": "2026-12-04T20:00:00Z",
-      "league": "La Liga",
-      "league_country": "Spain",
+      "fixture_id": 560686,
+      "home_team": "Ipswich Town FC",
+      "away_team": "Newcastle United FC",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "league": "Premier League",
+      "league_country": "England",
+      "model_lambdas": {
+        "home_expected_goals": 1.512,
+        "away_expected_goals": 1.5,
+        "total_expected_goals": 3.012,
+        "expected_cards": 3.6
+      },
+      "model_projections": {
+        "btts_yes": 0.6056,
+        "over_2_5_goals": 0.5795,
+        "over_1_5_goals": 0.8026,
+        "home_win": 0.3814,
+        "draw": 0.2424,
+        "away_win": 0.3761
+      },
+      "using_xg": false,
+      "bets": [],
+      "builder": null,
+      "odds_available": false
+    },
+    {
+      "fixture_id": 560690,
+      "home_team": "Liverpool FC",
+      "away_team": "Leeds United FC",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "league": "Premier League",
+      "league_country": "England",
+      "model_lambdas": {
+        "home_expected_goals": 1.62,
+        "away_expected_goals": 1.35,
+        "total_expected_goals": 2.97,
+        "expected_cards": 3.6
+      },
+      "model_projections": {
+        "btts_yes": 0.5942,
+        "over_2_5_goals": 0.5701,
+        "over_1_5_goals": 0.7963,
+        "home_win": 0.4385,
+        "draw": 0.242,
+        "away_win": 0.3195
+      },
+      "using_xg": false,
+      "bets": [],
+      "builder": null,
+      "odds_available": false
+    },
+    {
+      "fixture_id": 560691,
+      "home_team": "Fulham FC",
+      "away_team": "Brentford FC",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "league": "Premier League",
+      "league_country": "England",
       "model_lambdas": {
         "home_expected_goals": 1.026,
-        "away_expected_goals": 1.2,
-        "total_expected_goals": 2.226,
+        "away_expected_goals": 1.45,
+        "total_expected_goals": 2.476,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.4483,
-        "over_2_5_goals": 0.3842,
-        "over_1_5_goals": 0.6517,
-        "home_win": 0.3126,
-        "draw": 0.2878,
-        "away_win": 0.3996
+        "btts_yes": 0.4911,
+        "over_2_5_goals": 0.45,
+        "over_1_5_goals": 0.7077,
+        "home_win": 0.2673,
+        "draw": 0.2641,
+        "away_win": 0.4686
       },
       "using_xg": false,
       "bets": [],
@@ -292,51 +240,25 @@
       "odds_available": false
     },
     {
-      "fixture_id": 564772,
-      "home_team": "Real Racing Club de Santander",
-      "away_team": "RC Deportivo La Coru\u00f1a",
-      "kickoff_utc": "2026-12-05T13:00:00Z",
-      "league": "La Liga",
-      "league_country": "Spain",
+      "fixture_id": 560689,
+      "home_team": "Manchester City FC",
+      "away_team": "Chelsea FC",
+      "kickoff_utc": "2026-12-12T17:30:00Z",
+      "league": "Premier League",
+      "league_country": "England",
       "model_lambdas": {
-        "home_expected_goals": 1.782,
-        "away_expected_goals": 1.7,
-        "total_expected_goals": 3.482,
+        "home_expected_goals": 1.89,
+        "away_expected_goals": 1.65,
+        "total_expected_goals": 3.54,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.6798,
-        "over_2_5_goals": 0.6758,
-        "over_1_5_goals": 0.8622,
-        "home_win": 0.4052,
-        "draw": 0.2233,
-        "away_win": 0.3715
-      },
-      "using_xg": false,
-      "bets": [],
-      "builder": null,
-      "odds_available": false
-    },
-    {
-      "fixture_id": 564777,
-      "home_team": "Rayo Vallecano de Madrid",
-      "away_team": "Levante UD",
-      "kickoff_utc": "2026-12-05T15:15:00Z",
-      "league": "La Liga",
-      "league_country": "Spain",
-      "model_lambdas": {
-        "home_expected_goals": 1.728,
-        "away_expected_goals": 1.35,
-        "total_expected_goals": 3.078,
-        "expected_cards": 3.6
-      },
-      "model_projections": {
-        "btts_yes": 0.6092,
-        "over_2_5_goals": 0.5941,
-        "over_1_5_goals": 0.8122,
-        "home_win": 0.4642,
-        "draw": 0.235,
-        "away_win": 0.3008
+        "btts_yes": 0.6859,
+        "over_2_5_goals": 0.6865,
+        "over_1_5_goals": 0.8683,
+        "home_win": 0.4389,
+        "draw": 0.2199,
+        "away_win": 0.3412
       },
       "using_xg": false,
       "bets": [],
@@ -519,6 +441,84 @@
         "home_win": 0.5134,
         "draw": 0.2204,
         "away_win": 0.2662
+      },
+      "using_xg": false,
+      "bets": [],
+      "builder": null,
+      "odds_available": false
+    },
+    {
+      "fixture_id": 564698,
+      "home_team": "Rayo Vallecano de Madrid",
+      "away_team": "Athletic Club",
+      "kickoff_utc": "2026-12-09T19:00:00Z",
+      "league": "La Liga",
+      "league_country": "Spain",
+      "model_lambdas": {
+        "home_expected_goals": 1.188,
+        "away_expected_goals": 1.5,
+        "total_expected_goals": 2.688,
+        "expected_cards": 3.6
+      },
+      "model_projections": {
+        "btts_yes": 0.5401,
+        "over_2_5_goals": 0.5034,
+        "over_1_5_goals": 0.7492,
+        "home_win": 0.3007,
+        "draw": 0.2552,
+        "away_win": 0.4442
+      },
+      "using_xg": false,
+      "bets": [],
+      "builder": null,
+      "odds_available": false
+    },
+    {
+      "fixture_id": 564783,
+      "home_team": "Elche CF",
+      "away_team": "Sevilla FC",
+      "kickoff_utc": "2026-12-11T20:00:00Z",
+      "league": "La Liga",
+      "league_country": "Spain",
+      "model_lambdas": {
+        "home_expected_goals": 1.512,
+        "away_expected_goals": 1.35,
+        "total_expected_goals": 2.862,
+        "expected_cards": 3.6
+      },
+      "model_projections": {
+        "btts_yes": 0.5774,
+        "over_2_5_goals": 0.5452,
+        "over_1_5_goals": 0.7793,
+        "home_win": 0.412,
+        "draw": 0.2487,
+        "away_win": 0.3393
+      },
+      "using_xg": false,
+      "bets": [],
+      "builder": null,
+      "odds_available": false
+    },
+    {
+      "fixture_id": 564782,
+      "home_team": "Levante UD",
+      "away_team": "Deportivo Alav\u00e9s",
+      "kickoff_utc": "2026-12-12T13:00:00Z",
+      "league": "La Liga",
+      "league_country": "Spain",
+      "model_lambdas": {
+        "home_expected_goals": 1.566,
+        "away_expected_goals": 1.55,
+        "total_expected_goals": 3.116,
+        "expected_cards": 3.6
+      },
+      "model_projections": {
+        "btts_yes": 0.6232,
+        "over_2_5_goals": 0.6023,
+        "over_1_5_goals": 0.8175,
+        "home_win": 0.3846,
+        "draw": 0.2378,
+        "away_win": 0.3776
       },
       "using_xg": false,
       "bets": [],
