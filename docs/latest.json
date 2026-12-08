@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:23:28.410573+00:00",
+  "generated_at": "2026-12-08T19:14:14.018178+00:00",
   "dry_run": false,
   "total_fixtures": 20,
   "total_tier1_bets": 0,
@@ -299,18 +299,18 @@
       "league": "La Liga",
       "league_country": "Spain",
       "model_lambdas": {
-        "home_expected_goals": 1.458,
-        "away_expected_goals": 1.4,
-        "total_expected_goals": 2.858,
+        "home_expected_goals": 1.512,
+        "away_expected_goals": 1.65,
+        "total_expected_goals": 3.162,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.5781,
-        "over_2_5_goals": 0.5443,
-        "over_1_5_goals": 0.7786,
-        "home_win": 0.3882,
-        "draw": 0.2497,
-        "away_win": 0.3621
+        "btts_yes": 0.6298,
+        "over_2_5_goals": 0.6121,
+        "over_1_5_goals": 0.8238,
+        "home_win": 0.3527,
+        "draw": 0.2353,
+        "away_win": 0.412
       },
       "using_xg": false,
       "bets": [],
@@ -378,17 +378,17 @@
       "league_country": "Spain",
       "model_lambdas": {
         "home_expected_goals": 1.35,
-        "away_expected_goals": 2.65,
-        "total_expected_goals": 4.0,
+        "away_expected_goals": 2.9,
+        "total_expected_goals": 4.25,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.6884,
-        "over_2_5_goals": 0.7619,
-        "over_1_5_goals": 0.9084,
-        "home_win": 0.1764,
-        "draw": 0.1718,
-        "away_win": 0.6518
+        "btts_yes": 0.7,
+        "over_2_5_goals": 0.7963,
+        "over_1_5_goals": 0.9251,
+        "home_win": 0.1519,
+        "draw": 0.1554,
+        "away_win": 0.6927
       },
       "using_xg": false,
       "bets": [],
