@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:42:26.779342+00:00",
+  "generated_at": "2026-12-12T00:03:51.217456+00:00",
   "dry_run": false,
   "total_fixtures": 20,
   "total_tier1_bets": 0,
@@ -91,18 +91,18 @@
       "league": "Premier League",
       "league_country": "England",
       "model_lambdas": {
-        "home_expected_goals": 1.458,
-        "away_expected_goals": 1.45,
-        "total_expected_goals": 2.908,
+        "home_expected_goals": 1.512,
+        "away_expected_goals": 1.5,
+        "total_expected_goals": 3.012,
         "expected_cards": 3.6
       },
       "model_projections": {
-        "btts_yes": 0.5873,
-        "over_2_5_goals": 0.5559,
-        "over_1_5_goals": 0.7867,
-        "home_win": 0.3781,
-        "draw": 0.2474,
-        "away_win": 0.3745
+        "btts_yes": 0.6056,
+        "over_2_5_goals": 0.5795,
+        "over_1_5_goals": 0.8026,
+        "home_win": 0.3814,
+        "draw": 0.2424,
+        "away_win": 0.3761
       },
       "using_xg": false,
       "bets": [],
@@ -259,32 +259,6 @@
         "home_win": 0.3189,
         "draw": 0.2629,
         "away_win": 0.4182
-      },
-      "using_xg": false,
-      "bets": [],
-      "builder": null,
-      "odds_available": false
-    },
-    {
-      "fixture_id": 564783,
-      "home_team": "Elche CF",
-      "away_team": "Sevilla FC",
-      "kickoff_utc": "2026-12-11T20:00:00Z",
-      "league": "La Liga",
-      "league_country": "Spain",
-      "model_lambdas": {
-        "home_expected_goals": 1.512,
-        "away_expected_goals": 1.65,
-        "total_expected_goals": 3.162,
-        "expected_cards": 3.6
-      },
-      "model_projections": {
-        "btts_yes": 0.6298,
-        "over_2_5_goals": 0.6121,
-        "over_1_5_goals": 0.8238,
-        "home_win": 0.3527,
-        "draw": 0.2353,
-        "away_win": 0.412
       },
       "using_xg": false,
       "bets": [],
@@ -519,6 +493,32 @@
         "home_win": 0.3642,
         "draw": 0.2886,
         "away_win": 0.3472
+      },
+      "using_xg": false,
+      "bets": [],
+      "builder": null,
+      "odds_available": false
+    },
+    {
+      "fixture_id": 565888,
+      "home_team": "Hamburger SV",
+      "away_team": "FC Schalke 04",
+      "kickoff_utc": "2026-12-11T19:30:00Z",
+      "league": "Bundesliga",
+      "league_country": "Germany",
+      "model_lambdas": {
+        "home_expected_goals": 1.62,
+        "away_expected_goals": 1.1,
+        "total_expected_goals": 2.72,
+        "expected_cards": 3.6
+      },
+      "model_projections": {
+        "btts_yes": 0.5351,
+        "over_2_5_goals": 0.5113,
+        "over_1_5_goals": 0.7549,
+        "home_win": 0.4945,
+        "draw": 0.2472,
+        "away_win": 0.2583
       },
       "using_xg": false,
       "bets": [],
